@@ -1,4 +1,4 @@
-# 💰 API de Controle de Gastos
+#  API de Controle de Gastos
 
 ![CI](https://github.com/Madu030/api-controle-gastos/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
@@ -6,7 +6,7 @@
 
 API REST para registrar **receitas e despesas**, organizar por **categorias** e ver o **resumo do mês** (total de receitas, despesas, saldo e gastos por categoria).
 
-## 🛠️ Tecnologias
+##  Tecnologias
 
 - **Python 3.12** + **FastAPI**
 - **SQLAlchemy 2.0** (ORM)
@@ -16,7 +16,7 @@ API REST para registrar **receitas e despesas**, organizar por **categorias** e 
 - **Docker / Docker Compose**
 - **GitHub Actions** rodando os testes a cada push
 
-## 📁 Estrutura
+##  Estrutura
 
 ```
 app/
@@ -30,7 +30,7 @@ app/
 tests/                 # testes com banco em memória
 ```
 
-## 🚀 Como rodar
+##  Como rodar
 
 ### Com Docker (recomendado)
 
@@ -52,7 +52,7 @@ Sem a variável `DATABASE_URL`, a API usa um arquivo SQLite (`gastos.db`).
 
 Acesse a documentação interativa em **http://localhost:8000/docs**.
 
-## 📌 Endpoints
+##  Endpoints
 
 | Método | Rota | Descrição |
 |---|---|---|
@@ -67,7 +67,7 @@ Acesse a documentação interativa em **http://localhost:8000/docs**.
 | `GET` | `/transacoes/resumo?mes=2026-11` | Resumo do mês |
 | `GET` | `/health` | Verifica se a API está no ar |
 
-## 💡 Exemplos
+##  Exemplos
 
 **Criar uma despesa**
 
@@ -96,20 +96,20 @@ curl "http://localhost:8000/transacoes/resumo?mes=2026-11"
 }
 ```
 
-## ✅ Regras de negócio
+##  Regras de negócio
 
 - O valor precisa ser maior que zero (o `tipo` diz se é receita ou despesa).
 - Não é possível criar duas categorias com o mesmo nome.
 - Uma categoria com transações não pode ser removida.
 - Os valores usam `Decimal`, sem erros de arredondamento de `float`.
 
-## 🧪 Testes
+##  Testes
 
 ```bash
 pytest -v
 ```
 
-## 🗺️ Próximos passos
+##  Próximos passos
 
 - [ ] Migrations com Alembic
 - [ ] Autenticação com JWT (cada usuário vê só os seus gastos)
